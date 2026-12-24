@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Hyperdoc of Meryem BEN ASSILA</title>
+    <meta
+      name="description"
+      content="The Hyperdoc of Meryem BEN ASSILA, software engineering student: job application, resume, portfolio, GitHub and three videos in one place."
+    />
+    <meta name="theme-color" content="#24102f" />
+    <link rel="icon" type="image/svg+xml" href="portfolio/favicon.svg" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <p class="name">Meryem BEN ASSILA</p>
+      <a href="mailto:benassilameryeme@gmail.com">benassilameryeme@gmail.com</a>
+    </header>
+
+    <main id="stage">
+      <canvas id="sky" aria-hidden="true"></canvas>
+      <div id="core">
+        <h1>Hyperdoc</h1>
+        <p id="core-default">Software engineering student</p>
+        <p id="core-title" aria-hidden="true"></p>
+        <p id="core-text" aria-hidden="true"></p>
+      </div>
+      <nav aria-label="Elements of the Hyperdoc"><ul id="orbit"></ul></nav>
+    </main>
+
+    <footer>
+      <p>Everything about my application, in one place. Choose an element to open it.</p>
+      <button type="button" id="pause" aria-pressed="false">Pause</button>
+    </footer>
+
+    <dialog id="panel" aria-labelledby="panel-title">
+      <div class="panel-bar">
+        <button type="button" id="close">Back to the Hyperdoc</button>
+      </div>
+      <div id="panel-body"></div>
+    </dialog>
+
+    <template id="application">
+      <div class="application">
+        <div class="application-main">
+        <header class="application-head">
+          <h2 id="panel-title" tabindex="-1">Research Assistant, PFE 2027</h2>
+          <p class="lead">My application to the Oracle Morocco R&amp;D Center</p>
+          <dl>
+            <div><dt>Company</dt><dd>Oracle</dd></div>
+            <div><dt>Place</dt><dd>Casablanca, Morocco</dd></div>
+            <div><dt>Length</dt><dd>6 months</dd></div>
+            <div><dt>Available</dt><dd>From February 2027</dd></div>
+          </dl>
+          <div class="actions">
+            <a class="button" href="https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/330375" target="_blank" rel="noreferrer">See the offer at Oracle</a>
+            <button type="button" class="button outline" data-print>Print or save as PDF</button>
+          </div>
+        </header>
+
+        <article class="letter">
+          <h3>Cover letter</h3>
+          <p>Dear Oracle hiring team,</p>
+          <p>
+            I am a final-year engineering student in Software Engineering and Distributed Computing Systems at ENSET
+            Mohammedia. I am applying for the Research Assistant internship, PFE 2027, at your R&amp;D center in
+            Casablanca.
+          </p>
+          <p>
+            Distributed systems are the part of software I enjoy most. For E-Bank, an academic project, I designed and
+            built a banking application on my own, with separate services for customers, accounts and credit requests. I
+            used Spring Boot and Spring Cloud, applied CQRS and Event Sourcing with Axon Framework, and secured access
+            with Keycloak. My aim was to divide the work between the services so that
+            each one stays simple.
+          </p>
+          <p>
+            My internships taught me to build for real users. At Tasmim Web, I developed ServicePro alone in one month:
+            a platform that helps clients find a service provider nearby, with a live map and real-time messaging. At PRO
+            C3M, I worked in a team on an application for safety incidents, where I implemented access control with JWT and
+            built the React interfaces.
+          </p>
+          <p>
+            At Oracle, I would like to work on products used at a very large scale and to learn how experienced engineers
+            design, test and run them. In return, I bring a solid base in Java, a real interest in DevOps, and experience of
+            building applications on my own.
+          </p>
+          <p>
+            I am available for six months from February 2027, and I live in Mohammedia, close to Casablanca. I would be
+            happy to present my work in an interview.
+          </p>
+          <p>Kind regards,<br /><strong>Meryem BEN ASSILA</strong><br />benassilameryeme@gmail.com</p>
+        </article>
+        </div>
+
+        <section class="fit">
+          <h3>Where I could contribute</h3>
+          <p>These are three of the teams at the Morocco R&amp;D center, and what I have already built that is close to their work.</p>
+          <dl>
+            <div>
+              <dt>Oracle Cloud Infrastructure</dt>
+              <dd>E-Bank runs as microservices behind a gateway, with service discovery and central configuration. I also use Docker and Linux.</dd>
+            </div>
+            <div>
+              <dt>Database, Fusion and Analytics</dt>
+              <dd>I have built applications on PostgreSQL, MySQL and MongoDB, and used Event Sourcing to keep the full history of the data.</dd>
+            </div>
+            <div>
+              <dt>Industry Applications</dt>
+              <dd>At PRO C3M, I helped build a business application where four roles report, follow and decide on the same incident.</dd>
+            </div>
+          </dl>
+        </section>
+
+        <section class="attached">
+          <h3>With this application</h3>
+          <ul>
+            <li><a href="#resume" data-open="resume">Resume</a></li>
+            <li><a href="#portfolio" data-open="portfolio">Portfolio</a></li>
+            <li><a href="#github" data-open="github">GitHub</a></li>
+            <li><a href="#video-cv" data-open="video-cv">My CV in one minute</a></li>
+            <li><a href="#video-project" data-open="video-project">Project pitch</a></li>
+          </ul>
+        </section>
+      </div>
+    </template>
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
